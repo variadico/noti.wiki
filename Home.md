@@ -22,6 +22,11 @@ echo "export NOTI_SOUND=hero" >> ~/.bashrc
 noti
 ```
 
+## HipChat
+Log into your HipChat account. Go to My Account > Rooms > {pick a room} > Tokens. Create a new token. Set the Scope to "Send Notification". That's what you'll set `NOTI_HIPCHAT_TOK` to.
+
+Next, go to My Account > Rooms > {pick a room} > Summary. Look for "API ID". You can set `NOTI_HIPCHAT_DEST` to "API ID" or you can use the Room name, like "MyRoom".
+
 ## Pushbullet
 Log into your Pushbullet account. Next, click on [Settings](https://www.pushbullet.com/#settings) on the left sidebar. Scroll down to "Access Tokens" and click "Create Access Token". The text that appears will be what you'll set `NOTI_PUSHBULLET_TOK` to.
 
