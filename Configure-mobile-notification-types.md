@@ -1,3 +1,24 @@
+## Where to set configuration
+Noti uses environment variables for configuration. Here are a couple of ways of setting those.
+
+Set a variable for only 1 execution of `noti`. The next time you run `noti` this variable will no longer take effect.
+```
+NOTI_SOUND=hero noti
+```
+
+Set a variable for an entire shell session. Each time you run `noti` the variable will be in effect. However, after you close your terminal, the variable will be unset.
+```
+export NOTI_SOUND=hero
+noti
+```
+
+Set the variable in your shell `*rc` file. Whatever values you set here will persist across all shell sessions, until you remove the variable from your shell `rc` file.
+```
+# .bashrc, .zshrc, or whatever shell rc you use.
+echo "export NOTI_SOUND=hero" >> ~/.bashrc
+noti
+```
+
 ## Pushbullet
 Log into your Pushbullet account. Next, click on [Settings](https://www.pushbullet.com/#settings) on the left sidebar. Scroll down to "Access Tokens" and click "Create Access Token". The text that appears will be what you'll set `NOTI_PUSHBULLET_TOK` to.
 
