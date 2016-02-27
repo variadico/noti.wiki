@@ -1,4 +1,4 @@
-## Where to set configuration
+## Configuring
 Noti uses environment variables for configuration. Here are a couple of ways of setting those.
 
 ### One run
