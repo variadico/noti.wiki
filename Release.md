@@ -14,7 +14,24 @@ go test ./...
 * CHANGELOG.md
 * noti.go
 
-## Merge to master
+## Merge to mainline
 
 ```
+git checkout master
+git merge dev --ff-only
+
+# Repeat Run Tests. Make sure it still works.
+go install github.com/variadico/noti/cmd/noti
+
+# Go check make sure you didn't screw anything up. Make sure URLs in doc resolve
+# correctly. 
+git push origin master
+
+git tag v1.2.3
+git push origin v1.2.3
 ```
+
+## Edit Release information
+* Click on Releases > v1.2.3 > Edit tag. 
+* Make the release title v1.2.3.
+* Copy and paste the changes from CHANGELOG.md into the description box.
