@@ -31,7 +31,14 @@ git tag v1.2.3
 git push origin v1.2.3
 ```
 
-## Edit Release information
+## Edit GitHub release information
 * Click on Releases > v1.2.3 > Edit tag. 
 * Make the release title v1.2.3.
 * Copy and paste the changes from CHANGELOG.md into the description box.
+
+Upload binaries.
+```
+cd $GOPATH/bin
+tar -czf noti1.2.3.darwin-amd64.tar.gz noti
+# tar -czf noti1.2.3.linux-amd64.tar.gz noti
+```
