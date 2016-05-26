@@ -40,5 +40,14 @@ Upload binaries.
 ```
 cd $GOPATH/bin
 tar -czf noti1.2.3.darwin-amd64.tar.gz noti
-# tar -czf noti1.2.3.linux-amd64.tar.gz noti
+
+docker run --rm -it -v $GOPATH:/go golang:1.6.2 /bin/bash
+cd $GOPATH/bin
+rm noti
+
+go install github.com/variadico/noti/cmd/noti
+# Make sure it works.
+noti -h
+
+tar -czf noti1.2.3.linux-amd64.tar.gz noti
 ```
