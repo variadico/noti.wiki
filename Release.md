@@ -51,3 +51,7 @@ noti -h
 
 tar -czf noti1.2.3.linux-amd64.tar.gz noti
 ```
+
+## Eventually update Homebrew
+
+Need to get better at this.
