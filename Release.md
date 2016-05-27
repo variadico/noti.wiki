@@ -40,6 +40,7 @@ Upload binaries.
 ```
 cd $GOPATH/bin
 tar -czf noti1.2.3.darwin-amd64.tar.gz noti
+mv noti1.2.3.darwin-amd64.tar.gz ~/Desktop
 
 docker run --rm -it -v $GOPATH:/go golang:1.6.2 /bin/bash
 cd $GOPATH/bin
@@ -50,8 +51,11 @@ go install github.com/variadico/noti/cmd/noti
 noti -h
 
 tar -czf noti1.2.3.linux-amd64.tar.gz noti
+mv noti1.2.3.linux-amd64.tar.gz ~/Desktop
 ```
 
 ## Eventually update Homebrew
 
-Need to get better at this.
+Read this: https://github.com/Homebrew/homebrew-core/blob/master/.github/CONTRIBUTING.md#submit-a-123-version-upgrade-for-the-foo-formula
+
+And this: https://github.com/Homebrew/brew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md#create-your-pull-request-from-a-new-branch
